@@ -1,0 +1,339 @@
+{
+  "trainServices": [
+    {
+      "origin": [
+        {
+          "locationName": "Taunton",
+          "crs": "TAU",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Bristol Temple Meads",
+          "crs": "BRI",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": "09:52",
+      "eta": "On time",
+      "std": "09:54",
+      "etd": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": false,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": 3,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": null,
+      "delayReason": null,
+      "serviceID": "1428573WORBRIG_",
+      "adhocAlerts": null
+    },
+    {
+      "origin": [
+        {
+          "locationName": "Bristol Temple Meads",
+          "crs": "BRI",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Weston-super-Mare",
+          "crs": "WSM",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": "10:01",
+      "eta": "10:09",
+      "std": "10:03",
+      "etd": "10:11",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": false,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": 2,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": null,
+      "delayReason": "This train has been delayed by a late running train being in front of this one",
+      "serviceID": "1428601WORWSMG_",
+      "adhocAlerts": null
+    },
+    {
+      "origin": [
+        {
+          "locationName": "Bristol Temple Meads",
+          "crs": "BRI",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Taunton",
+          "crs": "TAU",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": "10:14",
+      "eta": "On time",
+      "std": "10:16",
+      "etd": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": false,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": 2,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": null,
+      "delayReason": null,
+      "serviceID": "1428644WORTAUG_",
+      "adhocAlerts": null
+    },
+    {
+      "origin": [
+        {
+          "locationName": "Plymouth",
+          "crs": "PLY",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Cardiff Central",
+          "crs": "CDF",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": "10:24",
+      "eta": "Cancelled",
+      "std": "10:26",
+      "etd": "Cancelled",
+      "platform": null,
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": true,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": null,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": "This train has been cancelled because of a shortage of train crew",
+      "delayReason": null,
+      "serviceID": "1428702WORCDFG_",
+      "adhocAlerts": null
+    },
+    {
+      "origin": [
+        {
+          "locationName": "Taunton",
+          "crs": "TAU",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Cardiff Central",
+          "crs": "CDF",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": "10:37",
+      "eta": "Delayed",
+      "std": "10:39",
+      "etd": "Delayed",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": false,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": 3,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": null,
+      "delayReason": "This train has been delayed by a fault with the signalling system",
+      "serviceID": "1428755WORCDFG_",
+      "adhocAlerts": null
+    },
+    {
+      "origin": [
+        {
+          "locationName": "Taunton",
+          "crs": "TAU",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Bristol Parkway",
+          "crs": "BPW",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": "10:47",
+      "eta": "10:52",
+      "std": "10:49",
+      "etd": "10:54",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": false,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": 2,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": null,
+      "delayReason": null,
+      "serviceID": "1428790WORBPWG_",
+      "adhocAlerts": null
+    },
+    {
+      "origin": [
+        {
+          "locationName": "Bristol Temple Meads",
+          "crs": "BRI",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Exeter St Davids",
+          "crs": "EXD",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": "10:58",
+      "eta": "On time",
+      "std": "11:00",
+      "etd": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": false,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": 3,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": null,
+      "delayReason": null,
+      "serviceID": "1428833WOREXDG_",
+      "adhocAlerts": null
+    },
+    {
+      "origin": [
+        {
+          "locationName": "Weston-super-Mare",
+          "crs": "WSM",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "Bristol Temple Meads",
+          "crs": "BRI",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": null,
+      "eta": null,
+      "std": "11:12",
+      "etd": "On time",
+      "platform": null,
+      "operator": "Great Western Railway",
+      "operatorCode": "GW",
+      "isCircularRoute": false,
+      "isCancelled": false,
+      "filterLocationCancelled": false,
+      "serviceType": "train",
+      "length": null,
+      "detachFront": false,
+      "isReverseFormation": false,
+      "cancelReason": null,
+      "delayReason": null,
+      "serviceID": "1428871WORBRIG_",
+      "adhocAlerts": null
+    }
+  ],
+  "busServices": null,
+  "ferryServices": null,
+  "generatedAt": "2026-12-28T09:48:12.4471937+00:00",
+  "locationName": "Worle",
+  "crs": "WOR",
+  "filterLocationName": null,
+  "filtercrs": null,
+  "filterType": "to",
+  "nrccMessages": [
+    {
+      "Value": "Disruption between Bristol Temple Meads and Bristol Parkway is expected until the end of the day. More details can be found in <a href=\"https://www.nationalrail.co.uk/service-disruptions/\">Latest Travel News</a>."
+    }
+  ],
+  "platformAvailable": true,
+  "areServicesAvailable": true
+}

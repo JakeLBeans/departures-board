@@ -1,0 +1,15 @@
+{
+  "name": "departures-board",
+  "version": "1.0.0",
+  "description": "Live departures board.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx http-server"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
